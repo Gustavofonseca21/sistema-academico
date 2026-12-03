@@ -1,0 +1,127 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f3f6fa;
+    color: #192c42;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+body > header {
+    padding: 24px 5%;
+    background: #163450;
+    color: white;
+}
+
+header h1, header p {
+    margin: 0;
+}
+
+main {
+    width: min(1050px, 94%);
+    margin: 24px auto;
+}
+
+.painel {
+    margin-bottom: 20px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #d7e0e9;
+    border-radius: 12px;
+}
+
+.painel h2 {
+    margin-top: 0;
+}
+
+.indicadores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 12px;
+    margin: 0;
+}
+
+.indicadores div {
+    padding: 14px;
+    background: #edf4fb;
+    border-radius: 8px;
+}
+
+.indicadores dd {
+    margin: 0;
+    font-size: 1.7rem;
+    font-weight: bold;
+}
+
+.linha, .acoes {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 10px;
+}
+
+label {
+    display: grid;
+    gap: 4px;
+}
+
+input, select, button {
+    padding: 9px 12px;
+    border: 1px solid #aebdca;
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    background: #20567d;
+    color: white;
+    border: 0;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #153d5b;
+}
+
+button.remover {
+    background: #963d36;
+}
+
+.tabela {
+    margin-top: 16px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #d7e0e9;
+    text-align: leftgitgi;
+}
+
+dialog {
+    width: min(420px, 90%);
+    border: 0;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+dialog::backdrop {
+    background: #15293999;
+}
+
+details {
+    margin: 10px 0;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: bold;
+}
